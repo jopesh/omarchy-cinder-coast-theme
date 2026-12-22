@@ -1,0 +1,35 @@
+mode = "dark"
+
+# Natural Indigo shadows and surfaces
+background = "#002630"
+dark_background = "#001d29"
+darker_background = "#000f1b"
+lighter_background = "#00343d"
+selection = "#317784"
+muted = "#80b1ba"
+
+foreground = "#e2f7fb"
+dark_foreground = "#91ced9"
+light_foreground = "#cdeff5"
+bright_foreground = "#f0fdff"
+
+# Blaze Orange marks focus. Apricot is for syntax.
+accent = "#fe6700"
+orange = "#ff8d43"
+red = "#ff8276"
+green = "#92d4ae"
+yellow = "#ffce89"
+blue = "#85bff0"
+magenta = "#daa7cd"
+cyan = "#66d5d1"
+brown = "#d39f7c"
+
+bright_red = "#ffa99a"
+bright_green = "#b5eac7"
+bright_yellow = "#ffe5c2"
+bright_blue = "#b3dbff"
+bright_magenta = "#f5c9e6"
+bright_cyan = "#a0ece8"
+
+splash_accent = "#fe6700"
+splash_foreground = "#e2f7fb"
