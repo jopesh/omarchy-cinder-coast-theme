@@ -37,3 +37,7 @@ We count the seconds between sweeps of the lighthouse beam. On the fourth pass, 
 We sail toward the last two stacks. The sun rises between them, and for the first time we can see the whole chain of islands behind us.
 
 ![Sunrise between two basalt stacks reflected in the sea](backgrounds/1-Twin-Gates.webp)
+
+## License
+
+[MIT License](LICENSE) © 2026 jopesh
